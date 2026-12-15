@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2.svg)
+![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/komo5805580-max/makefun-pumpfun-paper-sprint/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/komo5805580-max/makefun-pumpfun-paper-sprint/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2
+
 # Pump.fun 6H Paper Sprint
 
 Entry for the make.fun Pump.fun 6H Paper Sprint (pumpfun-replay template,
